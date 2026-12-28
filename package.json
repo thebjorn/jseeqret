@@ -116,7 +116,7 @@
     "@vitest/coverage-v8": "^4.1.11",
     "electron": "^42.10.0",
     "electron-builder": "^26.15.0",
-    "electron-vite": "^5.0.0",
+    "electron-vite": "^6.0.0",
     "svelte": "^5.56.2",
     "typedoc": "^0.28.19",
     "typescript": "^6.0.3",
